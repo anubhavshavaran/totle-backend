@@ -1,0 +1,11 @@
+[
+  { "id": 1, "name": "Node.js", "category": "Backend" },
+  { "id": 2, "name": "React", "category": "Frontend" },
+  { "id": 3, "name": "Docker", "category": "DevOps" },
+  { "id": 4, "name": "MongoDB", "category": "Database" },
+  { "id": 5, "name": "Express", "category": "Backend" },
+  { "id": 6, "name": "TypeScript", "category": "Wrapper Language for Javascript" },
+  { "id": 7, "name": "Go", "category": "Modern Programming Language" },
+  { "id": 8, "name": "Rust", "category": "Difficult Language" },
+  { "id": 9, "name": "NestJs", "category": "Framework with Architecture" }
+]
